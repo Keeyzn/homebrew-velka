@@ -1,6 +1,6 @@
 cask "velka" do
-  version "3.1.1"
-  sha256 "4f27ebd9a2f8a3899df2d5e091b1f9eeac9aa1ceba52c843d865ebba53f8a5de"
+  version "3.1.2"
+  sha256 "b573bf1a4b6939589d171d47f8bb739a1b92b3a31e41499c7ba1227c108bd18b"
 
   url "https://github.com/Keeyzn/velka-app/releases/download/v#{version}/Velka-mac.dmg"
   name "Velka"
