@@ -21,6 +21,7 @@ cask "velka" do
 
   caveats <<~EOS
     Velka is not signed with a paid Apple certificate yet.
-    On first launch: right-click Velka in Applications, choose Open, then confirm.
+    On first launch: try to open Velka once, then go to System Settings >
+    Privacy & Security and click Open Anyway.
   EOS
 end
