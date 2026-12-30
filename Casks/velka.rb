@@ -1,8 +1,8 @@
 cask "velka" do
   version "4.0.0"
-  sha256 "6a23369e46dd186ed250202462202354b94b92ba475bf9c67b00a141fcd9177b"
+  sha256 "d70a09e516152fb7bd551cb7f372a7fe608da59529bad79e151c588ad565e665"
 
-  url "https://github.com/Keeyzn/velka-app/releases/download/v#{version}/Velka-mac.dmg"
+  url "https://github.com/Keeyzn/velka-app/releases/download/v#{version}/Velka-mac.zip"
   name "Velka"
   desc "Lightweight Twitch player with video and chat in one window"
   homepage "https://keeyzn.github.io/velka-app/"
